@@ -2,7 +2,7 @@
   "source": "https://portal.cocatrel.com.br/api/v1/cafe/mercado/dia",
   "start_date": "2021-05-03",
   "end_date": "2026-12-23",
-  "generated_at_utc": "2026-12-23T08:58:14.9791453Z",
+  "generated_at_utc": "2026-12-23T18:03:12.7806918Z",
   "requested_days": 2061,
   "days_with_quotes": 1372,
   "days_without_records": 689,
