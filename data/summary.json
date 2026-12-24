@@ -2,13 +2,13 @@
   "source": "https://portal.cocatrel.com.br/api/v1/cafe/mercado/dia",
   "start_date": "2021-05-03",
   "end_date": "2026-12-24",
-  "generated_at_utc": "2026-12-24T09:08:32.4069085Z",
+  "generated_at_utc": "2026-12-24T17:52:31.2962127Z",
   "requested_days": 2062,
-  "days_with_quotes": 1373,
-  "days_without_records": 689,
+  "days_with_quotes": 1374,
+  "days_without_records": 688,
   "empty_days": 0,
   "failed_days": 0,
-  "quotation_rows": 20980,
+  "quotation_rows": 20996,
   "classifications": [
     "COC 01",
     "COC 02",
@@ -28,7 +28,7 @@
     "COC 16"
   ],
   "earliest_quote_date": "2021-05-03",
-  "latest_quote_date": "2026-12-23",
+  "latest_quote_date": "2026-12-24",
   "rows_with_date_mismatch": 0,
   "rows_with_price_at_or_below_one": 14
 }
